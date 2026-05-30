@@ -1,0 +1,5 @@
+{
+  "/api/game/[gamePk]/route": "app/api/game/[gamePk]/route.js",
+  "/api/schedule/route": "app/api/schedule/route.js",
+  "/page": "app/page.js"
+}

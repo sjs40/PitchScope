@@ -1,0 +1,3 @@
+{
+  "/api/game/[gamePk]/route": "app/api/game/[gamePk]/route.js"
+}
